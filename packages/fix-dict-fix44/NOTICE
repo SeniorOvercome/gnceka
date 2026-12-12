@@ -1,0 +1,24 @@
+@boarteam/fix-dict-fix44
+Copyright 2026 Boar Team
+
+This product includes software developed at Boar Team.
+
+The FIX 4.4 dictionary structure shipped in @boarteam/fix-dict-fix44 (tag
+numbers, field and enum names, datatypes, message and component structure, and
+required-ness) is generated from the QuickFIX FIX44.xml data dictionary.
+QuickFIX is distributed under the QuickFIX Software License; this product
+includes software developed by quickfixengine.org. The names "QuickFIX" and
+"quickfixengine.org" are not used to endorse or promote this product.
+
+The conditional-required ("C") presence markings are derived from the publicly
+published FIX 4.4 specification.
+
+Field, enum, and datatype descriptions are derived from the FIX Orchestra
+"orchestrations" repository (OrchestraFIX44.xml), © Copyright FIX Protocol
+Limited, licensed under the Apache License, Version 2.0, and reshaped into this
+dictionary's JSON form. See https://github.com/FIXTradingCommunity/orchestrations.
+
+Portions of the FIX specification are "Copyright FIX Protocol Limited". "FIX"
+and "Financial Information eXchange" are trademarks of FIX Protocol Limited.
+This project is an independent open-source implementation and is not affiliated
+with, sponsored by, or endorsed by FIX Protocol Limited.
